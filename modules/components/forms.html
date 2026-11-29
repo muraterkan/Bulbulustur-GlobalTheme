@@ -142,6 +142,19 @@
                                 </div>
 
                                 <div class="col-md-6">
+                                    <label class="form-label" for="bb_select_search_demo">Aranabilir select</label>
+                                    <select class="form-select" id="bb_select_search_demo" name="category" data-bb-select-search data-bb-select-search-placeholder="Kategori ara">
+                                        <option value="">Seçiniz</option>
+                                        <option value="1">Dijital Fotoğraf Çerçeveleri</option>
+                                        <option value="2">İç Giyim</option>
+                                        <option value="3">Işıklandırma</option>
+                                        <option value="4">Kamp Malzemeleri</option>
+                                        <option value="5">Ofis Kırtasiye</option>
+                                    </select>
+                                    <div class="form-text">select[data-bb-select-search] + bb-select-search.js. Asıl select formda kalır; büyük listelerde en fazla 100 sonuç çizilir.</div>
+                                </div>
+
+                                <div class="col-md-6">
                                     <label for="customRange1" class="form-label">Example range</label>
                                     <input type="range" class="form-range" id="customRange1" />
                                 </div>
@@ -402,6 +415,7 @@
     </main>
     <!--/::Main-->
     <script src="../../assets/js/core/bb-forms.js"></script>
+    <script src="../../assets/js/core/bb-select-search.js"></script>
     <script src="../../assets/js/core/bb-usage.js"></script>
     <script src="../../assets/js/panel/bb-component-panel-shell.js"></script>
     <!--/::Scripts-->
