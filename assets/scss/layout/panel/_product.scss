@@ -1,7 +1,11 @@
 /* Panel product editor — uses existing bb-card, forms and spacing tokens. */
 .bb-panel .bb-product-layout{display:grid;grid-template-columns:minmax(15rem,1fr) minmax(0,2.5fr);align-items:start;gap:var(--bb-panel-content-gap)}
 .bb-panel .bb-product-aside,.bb-panel .bb-product-main{display:grid;min-width:0;gap:var(--bb-panel-content-gap)}
-.bb-panel .bb-product-layout .bb-card-body{padding:var(--bb-space-4)}
+.bb-panel .bb-product-layout.bb-card,
+.bb-panel .bb-product-layout .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
+}
 .bb-panel .bb-product-thumbnail{display:grid;place-items:center;position:relative;min-height:10rem;background:var(--bb-tertiary-bg);border-radius:var(--bb-radius);overflow:hidden;margin-block:var(--bb-space-3)}
 .bb-panel .bb-product-thumbnail>.material-symbols-outlined{color:var(--bb-secondary-color);font-size:var(--bb-h1)}
 .bb-panel .bb-product-thumbnail img{display:block;max-width:100%;max-height:14rem;object-fit:contain}

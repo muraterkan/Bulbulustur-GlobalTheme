@@ -49,8 +49,10 @@
 .bb-panel .bb-monitor-demo-badge .material-symbols-outlined {
   font-size: var(--bb-fs-base);
 }
-.bb-panel .bb-monitor-filter-card .bb-card-body {
-  padding: var(--bb-space-3) var(--bb-space-4);
+.bb-panel .bb-monitor-filter-card.bb-card,
+.bb-panel .bb-monitor-filter-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-3);
 }
 .bb-panel .bb-monitor-filters {
   align-items: end;

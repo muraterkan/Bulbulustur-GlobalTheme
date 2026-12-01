@@ -517,8 +517,12 @@
   display: grid;
   justify-items: center;
   gap: var(--bb-space-4);
-  padding: calc(var(--bb-space-4) * 3);
   text-align: center;
+}
+.bb-panel .bb-checkout-confirmation.bb-card,
+.bb-panel .bb-checkout-confirmation .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) * 3);
+  --bb-card-body-py: calc(var(--bb-space-4) * 3);
 }
 .bb-panel .bb-checkout-done-icon {
   font-size: calc(var(--bb-space-4) * 4);
@@ -607,7 +611,9 @@
   .bb-panel .bb-checkout-grand-total {
     flex-wrap: wrap;
   }
-  .bb-panel .bb-checkout-confirmation .bb-card-body {
-    padding: var(--bb-space-4);
+  .bb-panel .bb-checkout-confirmation.bb-card,
+  .bb-panel .bb-checkout-confirmation .bb-card {
+    --bb-card-px: var(--bb-space-4);
+    --bb-card-body-py: var(--bb-space-4);
   }
 }

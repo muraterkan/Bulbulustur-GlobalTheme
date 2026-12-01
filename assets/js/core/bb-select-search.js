@@ -142,6 +142,31 @@
       close(true);
     }
 
+    // Menü tetikleyicinin altına/üstüne sabit (fixed) konumlanır: .table-responsive, .modal-body gibi overflow'lu atalar menüyü kırpmaz/gizlemez.
+    function place() {
+      var r = trigger.getBoundingClientRect();
+      var below = window.innerHeight - r.bottom;
+      var above = r.top;
+      var need = Math.min(menu.scrollHeight || 320, 360);
+      menu.style.position = "fixed";
+      menu.style.margin = "0";
+      menu.style.inset = "auto";
+      menu.style.left = r.left + "px";
+      menu.style.width = r.width + "px";
+      menu.style.zIndex = "1080";
+      if (below < need + 8 && above > below) {
+        menu.style.top = "auto";
+        menu.style.bottom = (window.innerHeight - r.top + 4) + "px";
+      } else {
+        menu.style.bottom = "auto";
+        menu.style.top = (r.bottom + 4) + "px";
+      }
+    }
+
+    function unplace() {
+      ["position", "margin", "inset", "left", "width", "zIndex", "top", "bottom"].forEach(function (k) { menu.style[k] = ""; });
+    }
+
     function open() {
       if (trigger.disabled) { return; }
       if (openInstance && openInstance !== api) { openInstance.close(false); }
@@ -150,10 +175,16 @@
       trigger.setAttribute("aria-expanded", "true");
       search.value = "";
       render("");
+      place();
+      window.addEventListener("scroll", place, true);
+      window.addEventListener("resize", place);
       search.focus();
     }
 
     function close(focusTrigger) {
+      window.removeEventListener("scroll", place, true);
+      window.removeEventListener("resize", place);
+      unplace();
       menu.classList.remove("show");
       trigger.setAttribute("aria-expanded", "false");
       if (openInstance === api) { openInstance = null; }

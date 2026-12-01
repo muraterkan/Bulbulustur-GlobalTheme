@@ -447,3 +447,29 @@
   color: var(--bb-success-text);
   font-size: var(--bb-fs-xs);
 }
+
+/* Entegrasyon listesi: küçük logo (4.375rem) ve büyük entegrasyon adı. */
+.bb-panel .bb-integration-logo.bb-integration-logo-sm {
+  flex: 0 0 4.375rem;
+  width: 4.375rem;
+  height: 4.375rem;
+}
+
+.bb-panel .bb-integration-logo.bb-integration-logo-sm .bb-integration-logo-fallback {
+  font-size: var(--bb-fs-lg);
+}
+
+.bb-panel .bb-integration-name {
+  display: block;
+  color: var(--bb-emphasis-color);
+  font-size: var(--bb-h4);
+  font-weight: var(--bb-fw-semibold);
+  line-height: var(--bb-line-height-heading);
+}
+
+/* Eşleşmeyen değerler: "Bizdeki karşılığı" seçimi hücrede ortalanır, sabit okunur genişlik. */
+.bb-panel .bb-unmatched-select {
+  width: min(100%, 18rem);
+  margin-inline: auto;
+  text-align: start;
+}

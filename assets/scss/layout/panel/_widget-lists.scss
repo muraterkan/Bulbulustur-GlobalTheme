@@ -3,7 +3,11 @@
 .bb-panel .bb-widget-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:var(--bb-widget-gap);align-items:start}
 .bb-panel .bb-widget-grid>.bb-widget-card{grid-column:span 2;min-width:0}
 .bb-panel .bb-widget-grid>.bb-widget-card--wide{grid-column:span 3}
-.bb-panel .bb-widget-card .bb-card-body{padding:var(--bb-space-4)}
+.bb-panel .bb-widget-card.bb-card,
+.bb-panel .bb-widget-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
+}
 .bb-panel .bb-widget-card .bb-card-header{gap:var(--bb-space-2)}
 .bb-panel .bb-widget-heading{display:grid;gap:var(--bb-space-1);min-width:0}
 .bb-panel .bb-widget-heading .bb-card-title{margin:0}

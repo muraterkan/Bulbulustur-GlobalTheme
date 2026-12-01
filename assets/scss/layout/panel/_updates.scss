@@ -1,6 +1,10 @@
 /* Updates / changelog page */
 .bb-panel .bb-updates-hero { margin-bottom: calc(var(--bb-space-4) + var(--bb-space-2)); }
-.bb-panel .bb-updates-hero .bb-card-body { padding: calc(var(--bb-space-4) * 1.5); }
+.bb-panel .bb-updates-hero.bb-card,
+.bb-panel .bb-updates-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) * 1.5);
+  --bb-card-body-py: calc(var(--bb-space-4) * 1.5);
+}
 .bb-panel .bb-updates-date { display:flex; align-items:center; gap:var(--bb-space-2); margin-bottom:var(--bb-space-3); color:var(--bb-secondary-color); font-size:var(--bb-fs-xs); }
 .bb-panel .bb-updates-hero h2 { margin:0 0 var(--bb-space-2); font-size:var(--bb-h3); color:var(--bb-heading-color); }
 .bb-panel .bb-updates-hero h3 { margin:var(--bb-space-4) 0 var(--bb-space-2); font-size:var(--bb-h5); color:var(--bb-heading-color); }

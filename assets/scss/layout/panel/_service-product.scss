@@ -2,7 +2,12 @@
 .bb-panel .bb-service-page{padding-bottom:var(--bb-space-6)}
 .bb-panel .bb-service-shell{display:grid;gap:var(--bb-space-5)}
 .bb-panel .bb-service-hero{overflow:hidden}
-.bb-panel .bb-service-hero .bb-card-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(22rem,.95fr);gap:var(--bb-space-6);align-items:center;min-height:26rem;padding:calc(var(--bb-space-5)*1.4)}
+.bb-panel .bb-service-hero .bb-card-body{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(22rem,.95fr);gap:var(--bb-space-6);align-items:center;min-height:26rem;}
+.bb-panel .bb-service-hero.bb-card,
+.bb-panel .bb-service-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-5)*1.4);
+  --bb-card-body-py: calc(var(--bb-space-5)*1.4);
+}
 .bb-panel .bb-service-kicker{display:inline-flex;width:fit-content;margin-bottom:var(--bb-space-3)}
 .bb-panel .bb-service-hero h2{max-width:42rem;margin:0;color:var(--bb-heading-color);font-size:var(--bb-h1);font-weight:var(--bb-fw-semibold);line-height:var(--bb-line-height-heading)}
 .bb-panel .bb-service-hero p{max-width:42rem;margin:var(--bb-space-3) 0 0;color:var(--bb-secondary-color);font-size:var(--bb-fs-sm)}
@@ -63,7 +68,12 @@
 .bb-panel .bb-service-faq-copy h2{margin:0;color:var(--bb-heading-color);font-size:var(--bb-h3);font-weight:var(--bb-fw-semibold)}
 .bb-panel .bb-service-faq-copy p{margin:var(--bb-space-2) 0 0;color:var(--bb-secondary-color);font-size:var(--bb-fs-xs)}
 .bb-panel .bb-service-cta{overflow:hidden;background:linear-gradient(135deg,var(--bb-primary-light),var(--bb-surface-elevated))}
-.bb-panel .bb-service-cta .bb-card-body{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--bb-space-4);align-items:center;padding:var(--bb-space-5)}
+.bb-panel .bb-service-cta .bb-card-body{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:var(--bb-space-4);align-items:center;}
+.bb-panel .bb-service-cta.bb-card,
+.bb-panel .bb-service-cta .bb-card {
+  --bb-card-px: var(--bb-space-5);
+  --bb-card-body-py: var(--bb-space-5);
+}
 .bb-panel .bb-service-cta h2{margin:0;color:var(--bb-heading-color);font-size:var(--bb-h3);font-weight:var(--bb-fw-semibold)}
 .bb-panel .bb-service-cta p{margin:var(--bb-space-2) 0 0;color:var(--bb-secondary-color);font-size:var(--bb-fs-sm)}
 .bb-panel .bb-service-cta-actions{display:flex;flex-wrap:wrap;gap:var(--bb-space-2)}
@@ -99,7 +109,12 @@
 
 .bb-panel .bb-service-hero .bb-card-body {
   min-height: 30rem;
-  padding: calc(var(--bb-space-6) * 1.35);
+}
+
+.bb-panel .bb-service-hero.bb-card,
+.bb-panel .bb-service-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.35);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.35);
 }
 
 .bb-panel .bb-service-kicker {
@@ -272,8 +287,10 @@
   box-shadow: none;
 }
 
-.bb-panel .bb-service-cta .bb-card-body {
-  padding: calc(var(--bb-space-6) * 1.15);
+.bb-panel .bb-service-cta.bb-card,
+.bb-panel .bb-service-cta .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.15);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.15);
 }
 
 @media (max-width: 991.98px) {

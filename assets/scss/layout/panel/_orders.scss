@@ -1,5 +1,8 @@
-/* Order listing — scoped extension of bb-table, bb-pagination and existing dropdown. */
-.bb-panel .bb-orders-list .bb-card-body{padding:var(--bb-space-4)}
+.bb-panel .bb-orders-list.bb-card,
+.bb-panel .bb-orders-list .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
+}
 .bb-panel .bb-orders-filters{display:flex;align-items:end;flex-wrap:wrap;gap:var(--bb-space-3);justify-content:space-between;margin-bottom:var(--bb-space-4)}
 .bb-panel .bb-orders-filters .bb-orders-search{flex:2 1 14rem}
 .bb-panel .bb-orders-filters .bb-orders-date{flex:1 1 12rem}

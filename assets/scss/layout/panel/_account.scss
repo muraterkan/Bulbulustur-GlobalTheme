@@ -72,7 +72,11 @@
 
 /* User Profile — shared Bulbulustur-style identity card and subpage layout. */
 .bb-panel .bb-profile-hero { overflow: visible; }
-.bb-panel .bb-profile-hero .bb-card-body { padding: calc(var(--bb-space-4) + var(--bb-space-2)); }
+.bb-panel .bb-profile-hero.bb-card,
+.bb-panel .bb-profile-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) + var(--bb-space-2));
+  --bb-card-body-py: calc(var(--bb-space-4) + var(--bb-space-2));
+}
 .bb-panel .bb-profile-hero-main {
   display: grid;
   grid-template-columns: 10rem minmax(0, 1fr);

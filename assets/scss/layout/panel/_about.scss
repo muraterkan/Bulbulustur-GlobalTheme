@@ -322,7 +322,12 @@
 
 .bb-panel .bb-about-hero .bb-card-body {
   min-height: 26rem;
-  padding: calc(var(--bb-space-6) * 1.25);
+}
+
+.bb-panel .bb-about-hero.bb-card,
+.bb-panel .bb-about-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.25);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.25);
 }
 
 .bb-panel .bb-about-kicker {

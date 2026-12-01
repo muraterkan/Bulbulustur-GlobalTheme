@@ -9147,6 +9147,9 @@ Header
   border-bottom: var(--bb-card-border-width) solid var(--bb-card-border-color);
 }
 
+/* Yan boşluk sözleşmesi: header, body ve footer yatay boşluğu YALNIZ --bb-card-px'ten alır; kartın içeriği (başlık, metin, tablo, buton)
+   hep aynı çizgide başlar/biter. Bir kart farklı boşluk istiyorsa body'ye padding yazılmaz; kartın kendisinde token verilir:
+   .bb-panel .x.bb-card, .bb-panel .x .bb-card { --bb-card-px: ...; --bb-card-body-py: ...; } (token local tanımlı olduğu için karta uygulanmalıdır). */
 .bb-card-body,
 .bb-card .card-body {
   padding: var(--bb-card-body-py) var(--bb-card-px);
@@ -9159,6 +9162,20 @@ Header
   background: transparent;
   color: var(--bb-card-muted);
   border-top: var(--bb-card-border-width) solid var(--bb-card-border-color);
+}
+
+/* Kartın içindeki tablo: gövde yan boşluğuna taşırılır (.bb-card-bleed) ya da gövde p-0 verilir; ilk/son hücre yan boşluğu
+   kart başlığı/gövdesiyle aynı --bb-card-px'tir, tablo kartın kenarından kenarına uzanır. */
+.bb-card-bleed {
+  margin-inline: calc(var(--bb-card-px) * -1);
+}
+
+:is(.bb-card-body.p-0, .bb-card-bleed) .table.bb-table > :not(caption) > * > :first-child {
+  padding-inline-start: var(--bb-card-px);
+}
+
+:is(.bb-card-body.p-0, .bb-card-bleed) .table.bb-table > :not(caption) > * > :last-child {
+  padding-inline-end: var(--bb-card-px);
 }
 
 /* header title helpers */

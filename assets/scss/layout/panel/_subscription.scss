@@ -2,7 +2,11 @@
 .bb-panel .bb-subscription-layout{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(17rem,1fr);align-items:start;gap:var(--bb-panel-content-gap)}
 .bb-panel .bb-subscription-main{display:grid;gap:var(--bb-panel-content-gap);min-width:0}
 .bb-panel .bb-subscription-summary{position:sticky;top:var(--bb-space-4);min-width:0}
-.bb-panel .bb-subscription-card .bb-card-body{padding:var(--bb-space-4)}
+.bb-panel .bb-subscription-card.bb-card,
+.bb-panel .bb-subscription-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
+}
 .bb-panel .bb-subscription-customer{display:flex;align-items:center;gap:var(--bb-space-3);margin-block:var(--bb-space-3)}
 .bb-panel .bb-subscription-customer .bb-symbol{flex:none}
 .bb-panel .bb-subscription-customer strong,.bb-panel .bb-subscription-method strong{display:block;color:var(--bb-emphasis-color);font-size:var(--bb-fs-sm)}

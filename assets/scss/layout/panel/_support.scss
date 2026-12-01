@@ -15,7 +15,11 @@
 .bb-panel .bb-support-tab:focus-visible{outline:var(--bb-focus-ring-width) solid var(--bb-primary)}
 .bb-panel .bb-support-resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--bb-panel-content-gap);margin-top:var(--bb-panel-content-gap)}
 .bb-panel .bb-support-resource-grid > .bb-card{min-width:0}
-.bb-panel .bb-support-resource-grid .bb-card-body{padding:var(--bb-space-4)}
+.bb-panel .bb-support-resource-grid.bb-card,
+.bb-panel .bb-support-resource-grid .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
+}
 .bb-panel .bb-support-card-heading{display:flex;align-items:center;justify-content:space-between;gap:var(--bb-space-3);margin-bottom:var(--bb-space-3)}
 .bb-panel .bb-support-card-heading h3{margin:0;font-size:var(--bb-fs-lg);color:var(--bb-emphasis-color);font-weight:var(--bb-fw-semibold)}
 .bb-panel .bb-support-card-heading a{color:var(--bb-primary-text);font-size:var(--bb-fs-xs);text-decoration:none}

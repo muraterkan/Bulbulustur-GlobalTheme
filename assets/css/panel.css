@@ -13093,6 +13093,32 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   font-size: var(--bb-fs-xs);
 }
 
+/* Entegrasyon listesi: küçük logo (4.375rem) ve büyük entegrasyon adı. */
+.bb-panel .bb-integration-logo.bb-integration-logo-sm {
+  flex: 0 0 4.375rem;
+  width: 4.375rem;
+  height: 4.375rem;
+}
+
+.bb-panel .bb-integration-logo.bb-integration-logo-sm .bb-integration-logo-fallback {
+  font-size: var(--bb-fs-lg);
+}
+
+.bb-panel .bb-integration-name {
+  display: block;
+  color: var(--bb-emphasis-color);
+  font-size: var(--bb-h4);
+  font-weight: var(--bb-fw-semibold);
+  line-height: var(--bb-line-height-heading);
+}
+
+/* Eşleşmeyen değerler: "Bizdeki karşılığı" seçimi hücrede ortalanır, sabit okunur genişlik. */
+.bb-panel .bb-unmatched-select {
+  width: min(100%, 18rem);
+  margin-inline: auto;
+  text-align: start;
+}
+
 .bb-panel .bb-merchant-dashboard {
   padding-bottom: var(--bb-space-6);
 }
@@ -13993,7 +14019,12 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
 
 .bb-panel .bb-about-hero .bb-card-body {
   min-height: 26rem;
-  padding: calc(var(--bb-space-6) * 1.25);
+}
+
+.bb-panel .bb-about-hero.bb-card,
+.bb-panel .bb-about-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.25);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.25);
 }
 
 .bb-panel .bb-about-kicker {
@@ -14185,7 +14216,12 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   gap: var(--bb-space-6);
   align-items: center;
   min-height: 26rem;
-  padding: calc(var(--bb-space-5) * 1.4);
+}
+
+.bb-panel .bb-service-hero.bb-card,
+.bb-panel .bb-service-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-5)*1.4);
+  --bb-card-body-py: calc(var(--bb-space-5)*1.4);
 }
 
 .bb-panel .bb-service-kicker {
@@ -14602,7 +14638,12 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   grid-template-columns: minmax(0, 1fr) auto;
   gap: var(--bb-space-4);
   align-items: center;
-  padding: var(--bb-space-5);
+}
+
+.bb-panel .bb-service-cta.bb-card,
+.bb-panel .bb-service-cta .bb-card {
+  --bb-card-px: var(--bb-space-5);
+  --bb-card-body-py: var(--bb-space-5);
 }
 
 .bb-panel .bb-service-cta h2 {
@@ -14688,7 +14729,12 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
 
 .bb-panel .bb-service-hero .bb-card-body {
   min-height: 30rem;
-  padding: calc(var(--bb-space-6) * 1.35);
+}
+
+.bb-panel .bb-service-hero.bb-card,
+.bb-panel .bb-service-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.35);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.35);
 }
 
 .bb-panel .bb-service-kicker {
@@ -14859,8 +14905,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   box-shadow: none;
 }
 
-.bb-panel .bb-service-cta .bb-card-body {
-  padding: calc(var(--bb-space-6) * 1.15);
+.bb-panel .bb-service-cta.bb-card,
+.bb-panel .bb-service-cta .bb-card {
+  --bb-card-px: calc(var(--bb-space-6) * 1.15);
+  --bb-card-body-py: calc(var(--bb-space-6) * 1.15);
 }
 
 @media (max-width: 991.98px) {
@@ -16223,8 +16271,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   font-size: var(--bb-fs-base);
 }
 
-.bb-panel .bb-monitor-filter-card .bb-card-body {
-  padding: var(--bb-space-3) var(--bb-space-4);
+.bb-panel .bb-monitor-filter-card.bb-card,
+.bb-panel .bb-monitor-filter-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-3);
 }
 
 .bb-panel .bb-monitor-filters {
@@ -17745,8 +17795,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   overflow: visible;
 }
 
-.bb-panel .bb-profile-hero .bb-card-body {
-  padding: calc(var(--bb-space-4) + var(--bb-space-2));
+.bb-panel .bb-profile-hero.bb-card,
+.bb-panel .bb-profile-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) + var(--bb-space-2));
+  --bb-card-body-py: calc(var(--bb-space-4) + var(--bb-space-2));
 }
 
 .bb-panel .bb-profile-hero-main {
@@ -18929,8 +18981,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   min-width: 0;
 }
 
-.bb-panel .bb-support-resource-grid .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-support-resource-grid.bb-card,
+.bb-panel .bb-support-resource-grid .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-support-card-heading {
@@ -19078,8 +19132,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   margin-bottom: calc(var(--bb-space-4) + var(--bb-space-2));
 }
 
-.bb-panel .bb-updates-hero .bb-card-body {
-  padding: calc(var(--bb-space-4) * 1.5);
+.bb-panel .bb-updates-hero.bb-card,
+.bb-panel .bb-updates-hero .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) * 1.5);
+  --bb-card-body-py: calc(var(--bb-space-4) * 1.5);
 }
 
 .bb-panel .bb-updates-date {
@@ -19284,8 +19340,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   min-width: 0;
 }
 
-.bb-panel .bb-subscription-card .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-subscription-card.bb-card,
+.bb-panel .bb-subscription-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-subscription-customer {
@@ -20120,8 +20178,13 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   display: grid;
   justify-items: center;
   gap: var(--bb-space-4);
-  padding: calc(var(--bb-space-4) * 3);
   text-align: center;
+}
+
+.bb-panel .bb-checkout-confirmation.bb-card,
+.bb-panel .bb-checkout-confirmation .bb-card {
+  --bb-card-px: calc(var(--bb-space-4) * 3);
+  --bb-card-body-py: calc(var(--bb-space-4) * 3);
 }
 
 .bb-panel .bb-checkout-done-icon {
@@ -20221,8 +20284,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   .bb-panel .bb-checkout-grand-total {
     flex-wrap: wrap;
   }
-  .bb-panel .bb-checkout-confirmation .bb-card-body {
-    padding: var(--bb-space-4);
+  .bb-panel .bb-checkout-confirmation.bb-card,
+  .bb-panel .bb-checkout-confirmation .bb-card {
+    --bb-card-px: var(--bb-space-4);
+    --bb-card-body-py: var(--bb-space-4);
   }
 }
 /* Cart composition for Draugr / PosB digital services.
@@ -20936,8 +21001,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   gap: var(--bb-panel-content-gap);
 }
 
-.bb-panel .bb-product-layout .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-product-layout.bb-card,
+.bb-panel .bb-product-layout .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-product-thumbnail {
@@ -21476,8 +21543,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   gap: var(--bb-panel-content-gap);
 }
 
-.bb-panel .bb-social-layout .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-social-layout.bb-card,
+.bb-panel .bb-social-layout .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-social-profile {
@@ -21824,8 +21893,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   grid-column: span 3;
 }
 
-.bb-panel .bb-widget-card .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-widget-card.bb-card,
+.bb-panel .bb-widget-card .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-widget-card .bb-card-header {
@@ -22061,9 +22132,10 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
     grid-column: span 6;
   }
 }
-/* Order listing — scoped extension of bb-table, bb-pagination and existing dropdown. */
-.bb-panel .bb-orders-list .bb-card-body {
-  padding: var(--bb-space-4);
+.bb-panel .bb-orders-list.bb-card,
+.bb-panel .bb-orders-list .bb-card {
+  --bb-card-px: var(--bb-space-4);
+  --bb-card-body-py: var(--bb-space-4);
 }
 
 .bb-panel .bb-orders-filters {
@@ -25271,6 +25343,9 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   border-bottom: var(--bb-card-border-width) solid var(--bb-card-border-color);
 }
 
+/* Yan boşluk sözleşmesi: header, body ve footer yatay boşluğu YALNIZ --bb-card-px'ten alır; kartın içeriği (başlık, metin, tablo, buton)
+   hep aynı çizgide başlar/biter. Bir kart farklı boşluk istiyorsa body'ye padding yazılmaz; kartın kendisinde token verilir:
+   .bb-panel .x.bb-card, .bb-panel .x .bb-card { --bb-card-px: ...; --bb-card-body-py: ...; } (token local tanımlı olduğu için karta uygulanmalıdır). */
 .bb-card-body,
 .bb-card .card-body {
   padding: var(--bb-card-body-py) var(--bb-card-px);
@@ -25283,6 +25358,20 @@ html[data-bb-ui-profile=neutral][data-bs-theme=dark] .bb-panel > .bb-sidebar {
   background: transparent;
   color: var(--bb-card-muted);
   border-top: var(--bb-card-border-width) solid var(--bb-card-border-color);
+}
+
+/* Kartın içindeki tablo: gövde yan boşluğuna taşırılır (.bb-card-bleed) ya da gövde p-0 verilir; ilk/son hücre yan boşluğu
+   kart başlığı/gövdesiyle aynı --bb-card-px'tir, tablo kartın kenarından kenarına uzanır. */
+.bb-card-bleed {
+  margin-inline: calc(var(--bb-card-px) * -1);
+}
+
+:is(.bb-card-body.p-0, .bb-card-bleed) .table.bb-table > :not(caption) > * > :first-child {
+  padding-inline-start: var(--bb-card-px);
+}
+
+:is(.bb-card-body.p-0, .bb-card-bleed) .table.bb-table > :not(caption) > * > :last-child {
+  padding-inline-end: var(--bb-card-px);
 }
 
 /* header title helpers */
