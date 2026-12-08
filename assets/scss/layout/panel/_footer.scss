@@ -80,7 +80,7 @@
 .bb-panel .bb-panel-back-to-top {
   position: fixed;
   inset-inline-end: var(--bb-space-4);
-  inset-block-end: var(--bb-space-4);
+  inset-block-end: calc(var(--bb-space-4) + 3.75rem);
   z-index: var(--bb-z-fixed, 1030);
   display: inline-flex;
   align-items: center;
@@ -100,7 +100,8 @@
   display: none;
 }
 .bb-panel .bb-panel-back-to-top .material-symbols-outlined {
-  font-size: var(--bb-fs-lg);
+  font-size: var(--bb-fs-xl);
+  font-variation-settings: "wght" 600;
   line-height: 1;
 }
 @media (max-width: 767.98px) {
